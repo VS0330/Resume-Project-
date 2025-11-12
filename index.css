@@ -1,0 +1,53 @@
+#EDUbutton{
+background-color:green;
+  animation-name:EDUCATION;
+  animation-duration:4s;
+  animation-iteration-count:infinite;
+}
+@keyframes EDUCATION {
+  50%{
+    transform:translate(50px,140px)
+  }
+}
+#Skillsbutton{
+  background-color:blue;
+  animation-name:SKILLS;
+  animation-duration:4s;
+  animation-iteration-count:infinite;
+}
+@keyframes SKILLS{
+  50%{
+    transform:translate(50px,120px)
+  }
+}
+#Careergoalsbutton{
+  background-color:#a18a4d;
+  animation-name:CAREERGOALS;
+  animation-duration:4s;
+  animation-iteration-count:infinite;
+}
+@keyframes CAREERGOALS{
+  50%{
+    transform:translate(50px,100px)
+  }
+}
+h1{
+  text-align:center;
+  color:white;
+}
+ul{
+  color:white;
+}
+p{
+  text-align:center;
+  color:red;
+}
+body{
+  background-color:black;
+}
+#EDUbutton, #Skillsbutton, #Careergoalsbutton{
+  width:40vh;
+  color:white;
+  font-family:verdana;
+  font-size:15px;
+}
